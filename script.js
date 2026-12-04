@@ -155,13 +155,13 @@ let audioContext;
 let musicTimer;
 let isPlaying = false;
 
-function playTone(frequency, start, duration) {
+function playTone(frequency, start, duration, volume = .045) {
   const oscillator = audioContext.createOscillator();
   const gain = audioContext.createGain();
   oscillator.type = "sine";
   oscillator.frequency.value = frequency;
   gain.gain.setValueAtTime(.0001, start);
-  gain.gain.exponentialRampToValueAtTime(.09, start + .03);
+  gain.gain.exponentialRampToValueAtTime(volume, start + .06);
   gain.gain.exponentialRampToValueAtTime(.0001, start + duration);
   oscillator.connect(gain);
   gain.connect(audioContext.destination);
@@ -170,11 +170,21 @@ function playTone(frequency, start, duration) {
 }
 
 function playMelody() {
-  const notes = [261.63, 261.63, 293.66, 261.63, 349.23, 329.63,
-    261.63, 261.63, 293.66, 261.63, 392, 349.23];
+  const beat = .56;
+  const notes = [
+    [261.63, .5], [261.63, .5], [293.66, 1], [261.63, 1], [349.23, 1], [329.63, 2],
+    [261.63, .5], [261.63, .5], [293.66, 1], [261.63, 1], [392, 1], [349.23, 2],
+    [261.63, .5], [261.63, .5], [523.25, 1], [440, 1], [349.23, 1], [329.63, 1], [293.66, 2],
+    [466.16, .5], [466.16, .5], [440, 1], [349.23, 1], [392, 1], [349.23, 2]
+  ];
   const now = audioContext.currentTime + .05;
-  notes.forEach((note, index) => playTone(note, now + index * .38, .32));
-  musicTimer = setTimeout(playMelody, notes.length * 380 + 900);
+  let elapsed = 0;
+  notes.forEach(([frequency, beats]) => {
+    const duration = beat * beats;
+    playTone(frequency, now + elapsed, duration * .88);
+    elapsed += duration;
+  });
+  musicTimer = setTimeout(playMelody, (elapsed + beat * 1.5) * 1000);
 }
 
 if (musicButton && musicLabel) {
