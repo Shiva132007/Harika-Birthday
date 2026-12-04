@@ -149,19 +149,6 @@ if (birthdayQuoteDialog) {
   document.getElementById("closeFinalSurprise").addEventListener("click", () => {
     finalSurprise.close();
   });
-
-  const finalPhoto = document.querySelector("[data-final-photo]");
-  const finalPhotoPlaceholder = document.getElementById("finalPhotoPlaceholder");
-  if (finalPhoto && finalPhotoPlaceholder) {
-    const updateFinalPhoto = () => {
-      const photoLoaded = finalPhoto.complete && finalPhoto.naturalWidth > 0;
-      finalPhoto.hidden = !photoLoaded;
-      finalPhotoPlaceholder.hidden = photoLoaded;
-    };
-    finalPhoto.addEventListener("load", updateFinalPhoto);
-    finalPhoto.addEventListener("error", updateFinalPhoto);
-    updateFinalPhoto();
-  }
 }
 
 let audioContext;
