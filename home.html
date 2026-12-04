@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7b2c4" />
+    <title>Happy Birthday!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <header class="hero" id="top">
+      <nav class="nav page-nav" aria-label="Main navigation">
+        <a class="brand" href="home.html">Happy Birthday, Harika <span>&starf;</span></a>
+        <div class="nav-links">
+          <a href="home.html" aria-current="page">home</a>
+          <a href="note.html">a note</a>
+          <a href="memories.html">memories</a>
+          <a href="wish.html">wishes</a>
+          <a href="candles.html">candles</a>
+        </div>
+        <button class="music-button" id="musicButton" type="button" aria-label="Play birthday music">
+          <span class="music-icon">♪</span>
+          <span id="musicLabel">play a song</span>
+        </button>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">today is a special day</p>
+        <h1>Happy Birthday,<br /><em><span data-person-name>Harika</span></em></h1>
+        <p class="hero-copy">A little celebration made just for you.</p>
+        <a class="scroll-button" href="#next-pages">
+          <span>explore your day</span>
+          <span class="arrow" aria-hidden="true">&darr;</span>
+        </a>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="heart-card">
+          <span class="spark spark-one">&star;</span>
+          <span class="spark spark-two">&star;</span>
+          <div class="cake">
+            <div class="flame"></div>
+            <div class="candle candle-one"></div>
+            <div class="candle candle-two"></div>
+            <div class="candle candle-three"></div>
+            <div class="cake-top"></div>
+            <div class="cake-body"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-menu" id="next-pages">
+        <p class="eyebrow">your birthday pages</p>
+        <h2>Where would you like<br /><em>to go next?</em></h2>
+        <div class="page-link-grid">
+          <a class="page-link-card note-link" href="note.html">
+            <span class="page-link-number">01</span>
+            <span class="page-link-icon" aria-hidden="true">✉</span>
+            <span class="page-link-title">A little note</span>
+            <span class="page-link-copy">A few words to celebrate you.</span>
+            <span class="page-link-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="page-link-card memories-link" href="memories.html">
+            <span class="page-link-number">02</span>
+            <span class="page-link-icon" aria-hidden="true">✧</span>
+            <span class="page-link-title">Reasons you’re wonderful</span>
+            <span class="page-link-copy">A little appreciation page.</span>
+            <span class="page-link-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="page-link-card wishes-link" href="wish.html">
+            <span class="page-link-number">03</span>
+            <span class="page-link-icon" aria-hidden="true">🎂</span>
+            <span class="page-link-title">Happy Birthday, Harika</span>
+            <span class="page-link-copy">A wish for the year ahead.</span>
+            <span class="page-link-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="page-link-card candles-link" href="candles.html">
+            <span class="page-link-number">04</span>
+            <span class="page-link-icon" aria-hidden="true">🕯</span>
+            <span class="page-link-title">Make a wish</span>
+            <span class="page-link-copy">Tap a candle for a birthday quote.</span>
+            <span class="page-link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <button class="celebrate-button" type="button" data-celebrate>Celebrate!</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made just to celebrate you <span>&starf;</span></p>
+      <a href="#top">back to the top &uarr;</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

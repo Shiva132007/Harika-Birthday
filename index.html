@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7b2c4" />
+    <title>Birthday Guest Check-In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="login-screen" id="loginScreen" aria-labelledby="nameEntryTitle">
+      <form class="name-entry-card" id="nameEntryForm" aria-labelledby="nameEntryTitle" novalidate>
+        <p class="login-kicker">birthday guest check-in</p>
+        <h1 id="nameEntryTitle">What’s your name?</h1>
+        <label class="name-entry-label" for="guestName">Your name</label>
+        <input class="name-entry-input" id="guestName" name="name" type="text" autocomplete="name" maxlength="50" placeholder="Enter your name" aria-describedby="nameEntryHint nameEntryError" required />
+        <p class="name-entry-hint" id="nameEntryHint">Hint: Harika or m.harika</p>
+        <p class="name-entry-error" id="nameEntryError" aria-live="polite"></p>
+        <button class="name-entry-button" type="submit">Continue</button>
+      </form>
+
+      <div class="login-card" id="loginCard" hidden>
+        <div class="smiley-orb" aria-hidden="true">😊</div>
+        <p class="login-kicker">one very important question</p>
+        <h1 id="loginTitle">Are you single?</h1>
+        <p class="login-subtitle">Choose honestly. The smiley is watching.</p>
+        <div class="single-options" role="group" aria-label="Choose whether you are single">
+          <button class="single-choice yes-choice" type="button" data-answer="yes">Yes</button>
+          <button class="single-choice no-choice" type="button" data-answer="no">No</button>
+        </div>
+      </div>
+      <section class="confirmation-popup" id="singleConfirm" role="dialog" aria-modal="true" aria-labelledby="singleConfirmTitle" hidden>
+        <div class="smiley-orb" aria-hidden="true">😊</div>
+        <p class="login-kicker">just checking...</p>
+        <h2 id="singleConfirmTitle">Are you sure you’re single?</h2>
+        <p class="login-subtitle">This happy smiley needs a final answer.</p>
+        <div class="single-options">
+          <button class="single-choice yes-choice" type="button" data-confirm="yes">Yes</button>
+          <button class="single-choice no-choice" type="button" data-confirm="no">No</button>
+        </div>
+      </section>
+      <section class="confirmation-popup" id="notSingleConfirm" role="dialog" aria-modal="true" aria-labelledby="notSingleConfirmTitle" hidden>
+        <div class="smiley-orb sad-smiley" aria-hidden="true">🙁</div>
+        <p class="login-kicker">wait a second...</p>
+        <h2 id="notSingleConfirmTitle">Are you single?</h2>
+        <p class="login-subtitle">The smiley needs to double-check.</p>
+        <div class="single-options">
+          <button class="single-choice yes-choice" type="button" data-not-single="yes">Yes</button>
+          <button class="single-choice no-choice" type="button" data-not-single="no">No</button>
+        </div>
+      </section>
+      <section class="confirmation-popup crying-popup" id="cryingPopup" role="status" aria-label="Crying emoji" hidden>
+        <div class="smiley-orb sad-smiley" aria-hidden="true">😭</div>
+      </section>
+    </section>
+
+    <script src="gate.js"></script>
+  </body>
+</html>

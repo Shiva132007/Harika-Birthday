@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7b2c4" />
+    <title>A Birthday Note</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav page-nav" aria-label="Main navigation">
+      <a class="brand" href="home.html">Happy Birthday, Harika <span>&starf;</span></a>
+      <div class="nav-links">
+        <a href="home.html">home</a>
+        <a href="note.html" aria-current="page">a note</a>
+        <a href="memories.html">memories</a>
+        <a href="wish.html">wishes</a>
+        <a href="candles.html">candles</a>
+      </div>
+      <button class="music-button" id="musicButton" type="button" aria-label="Play birthday music">
+        <span class="music-icon">♪</span><span id="musicLabel">play a song</span>
+      </button>
+    </nav>
+    <main class="inner-page">
+      <section class="message-section">
+        <div class="section-label"><span>01</span> a little note</div>
+        <article class="letter">
+          <p class="letter-kicker">A little birthday confession for you,</p>
+          <h1>You make ordinary days<br /><em>a lot more interesting.</em></h1>
+          <p class="letter-copy">
+            I was going to pretend this was just a casual birthday message, but you're
+            ridiculously easy to compliment. I hope today brings you cake, laughter, and
+            someone making you feel as special as you make every room feel. 😉
+          </p>
+          <div class="signature">wishing you a beautiful year</div>
+          <button class="more-notes-button" id="moreNotesButton" type="button">
+            Tap here for more notes <span aria-hidden="true">↓</span>
+          </button>
+        </article>
+      </section>
+      <section class="extra-notes" id="extra-notes">
+        <p class="eyebrow">a few extra notes</p>
+        <h2>Little notes for your<br /><em>new year around the sun</em></h2>
+        <div class="note-grid">
+          <article class="note-card">
+            <span class="note-card-icon" aria-hidden="true">✦</span>
+            <h3>Birthday glow</h3>
+            <p>Happy Birthday, pretty girl! ❤️ Are you always this beautiful, or does your birthday make you glow a little extra? 😉 Either way, you're making it really hard not to admire you. ✨</p>
+          </article>
+          <article class="note-card">
+            <span class="note-card-icon" aria-hidden="true">☀</span>
+            <h3>Your birthday smile</h3>
+            <p>Happy Birthday to the girl with a smile that deserves its own birthday celebration. ❤️ I hope you smile a hundred times today, but secretly, I wish I could be the reason for at least one of them. 🙈</p>
+          </article>
+          <article class="note-card">
+            <span class="note-card-icon" aria-hidden="true">✧</span>
+            <h3>A little secret</h3>
+            <p>Happy Birthday to someone who might not know it, but has a pretty special admirer. 😉 Keep smiling, because honestly, that smile deserves a little extra attention. ❤️</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Made just to celebrate you <span>&starf;</span></p>
+      <a href="home.html">back to birthday home &uarr;</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

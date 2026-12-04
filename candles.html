@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7b2c4" />
+    <title>Make a Birthday Wish</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav page-nav" aria-label="Main navigation">
+      <a class="brand" href="home.html">Happy Birthday, Harika <span>&starf;</span></a>
+      <div class="nav-links">
+        <a href="home.html">home</a>
+        <a href="note.html">a note</a>
+        <a href="memories.html">memories</a>
+        <a href="wish.html">wishes</a>
+        <a href="candles.html" aria-current="page">candles</a>
+      </div>
+      <button class="music-button" id="musicButton" type="button" aria-label="Play birthday music">
+        <span class="music-icon">♪</span><span id="musicLabel">play a song</span>
+      </button>
+    </nav>
+
+    <main class="candles-page">
+      <p class="eyebrow">make a birthday wish</p>
+      <h1>Pick a candle,<br /><em>open a little surprise.</em></h1>
+      <p class="candles-intro">Tap any candle to reveal a birthday quote made just for <span data-person-name>Harika</span>.</p>
+
+      <div class="candles-stage">
+        <div class="candle-row">
+          <button class="birthday-candle" type="button" aria-label="Tap candle one for a birthday quote" aria-pressed="false" data-candle>
+            <span class="candle-flame" aria-hidden="true"></span>
+            <span class="candle-wick" aria-hidden="true"></span>
+            <span class="candle-stick" aria-hidden="true"></span>
+          </button>
+          <button class="birthday-candle" type="button" aria-label="Tap candle two for a birthday quote" aria-pressed="false" data-candle>
+            <span class="candle-flame" aria-hidden="true"></span>
+            <span class="candle-wick" aria-hidden="true"></span>
+            <span class="candle-stick" aria-hidden="true"></span>
+          </button>
+          <button class="birthday-candle" type="button" aria-label="Tap candle three for a birthday quote" aria-pressed="false" data-candle>
+            <span class="candle-flame" aria-hidden="true"></span>
+            <span class="candle-wick" aria-hidden="true"></span>
+            <span class="candle-stick" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="birthday-cake" aria-hidden="true"></div>
+      </div>
+      <p class="candle-progress" id="candleProgress" role="status" aria-live="polite">Birthday wishes discovered: 0 of 3</p>
+      <div class="candle-unlock" id="candleUnlock" hidden>
+        <p>You found all three wishes!</p>
+        <button class="quote-close" id="openFinalSurprise" type="button">Open your final surprise</button>
+      </div>
+    </main>
+
+    <dialog class="birthday-quote" id="birthdayQuote" aria-labelledby="birthdayQuoteTitle">
+      <div class="quote-emoji" aria-hidden="true">🎉</div>
+      <h2 id="birthdayQuoteTitle">A birthday wish for you</h2>
+      <p id="birthdayQuoteText"></p>
+      <button class="quote-close" id="closeBirthdayQuote" type="button">Back to the candles</button>
+    </dialog>
+
+    <dialog class="birthday-quote" id="finalSurprise" aria-labelledby="finalSurpriseTitle">
+      <div class="quote-emoji" aria-hidden="true">✨</div>
+      <h2 id="finalSurpriseTitle">One last birthday wish</h2>
+      <div class="final-photo-frame">
+        <img src="birthday-photo.jpg" alt="A favorite birthday memory" data-final-photo hidden />
+        <p id="finalPhotoPlaceholder">Add your favorite photo to the website folder as <strong>birthday-photo.jpg</strong> to reveal it here.</p>
+      </div>
+      <p>Since you found all three, here's the real secret: your smile has a way of making my whole day better. I hope today brings you the butterflies, laughter, and affection you deserve. And if I could make one birthday wish for myself, it'd be to see you smile like this again and again. Happy birthday, gorgeous. ❤️</p>
+      <button class="quote-close" id="closeFinalSurprise" type="button">Back to the candles</button>
+    </dialog>
+
+    <footer>
+      <p>Made just to celebrate you <span>&starf;</span></p>
+      <a href="home.html">back to birthday home &uarr;</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

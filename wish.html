@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7b2c4" />
+    <title>Birthday Wishes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <nav class="nav page-nav" aria-label="Main navigation">
+      <a class="brand" href="home.html">Happy Birthday, Harika <span>&starf;</span></a>
+      <div class="nav-links">
+        <a href="home.html">home</a>
+        <a href="note.html">a note</a>
+        <a href="memories.html">memories</a>
+        <a href="wish.html" aria-current="page">wishes</a>
+        <a href="candles.html">candles</a>
+      </div>
+      <button class="music-button" id="musicButton" type="button" aria-label="Play birthday music">
+        <span class="music-icon">♪</span><span id="musicLabel">play a song</span>
+      </button>
+    </nav>
+    <main class="inner-page">
+      <section class="wish-section">
+        <div class="wish-card">
+          <p class="eyebrow">make a wish, <span data-person-name>Harika</span></p>
+          <h1>Here’s to another year<br />of <em>beautiful moments.</em></h1>
+          <p><span data-person-name>Harika</span>, may the year ahead bring you laughter, new adventures, good surprises, and plenty of reasons to celebrate.</p>
+          <p>Maybe we don't talk much, but you really are a beautiful girl.</p>
+          <button class="wish-button" id="wishButton" type="button">
+            <span>&starf;</span> send a birthday wish
+          </button>
+        </div>
+      </section>
+      <section class="wish-jar-section" aria-labelledby="wishJarTitle">
+        <div class="wish-jar-card">
+          <p class="eyebrow">a little extra sweetness</p>
+          <h2 id="wishJarTitle">Pick a wish<br /><em>from the jar.</em></h2>
+          <button class="wish-jar-button" id="wishJarButton" type="button" aria-controls="wishJarMessage">
+            <span class="wish-jar-icon" aria-hidden="true">🫙</span>
+            <span>Tap the jar for a wish</span>
+          </button>
+          <p class="wish-jar-message" id="wishJarMessage" role="status" aria-live="polite" hidden></p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Made just to celebrate you <span>&starf;</span></p>
+      <a href="home.html">back to birthday home &uarr;</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
